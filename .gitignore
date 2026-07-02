@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Data and logs
+data/
+*.vcf
+*.vcf.gz
+*.log
+*.sqlite
+*.db
+
+
+# OS specific
+.DS_Store
+
+# Secrets and local environment configs
+.env
