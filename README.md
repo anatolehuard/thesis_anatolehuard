@@ -120,7 +120,4 @@ When executed successfully, data assets automatically register across six target
 - **cdm.procedure_occurrence**: Tracks machine platforms and batch timeline constraints.
 - **cdm.specimen**: Extracts biological tissue configurations from underlying study metrics.
 - **cdm.variant_occurrence & cdm.variant_annotation**: Houses fully reconciled genomic expressions containing unified HGVS, variant features, ClinVar parameters, and allele tracking variables.
-
-## 📄 License
-
-This architecture is released under the standard open-source MIT License. Free to deploy, alter, or reference with appropriate citation to this master's thesis research.
+  
